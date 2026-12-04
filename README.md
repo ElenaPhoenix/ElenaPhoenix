@@ -5,16 +5,16 @@ Analyst with experience in IT and FinTech. Background in operations management a
 ### Contact
 
 <p align="left">
-  <a href="tel:+79163266925"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/phone.svg" width="16" height="16" alt="Phone"></a> [+7 (916) 326-69-25](tel:+79163266925)<br>
-  <a href="https://t.me/yeganebirtane"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/telegram.svg" width="16" height="16" alt="Telegram"></a> [@yeganebirtane](https://t.me/yeganebirtane)<br>
-  <a href="https://mail.yandex.ru/compose?to=latikayegane@yandex.ru"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/email.svg" width="16" height="16" alt="Email"></a> [latikayegane@yandex.ru](https://mail.yandex.ru/compose?to=latikayegane@yandex.ru)<br>
-  <a href="https://www.linkedin.com/in/listenshareanalytics/"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/linkedin.svg" width="16" height="16" alt="LinkedIn"></a> [LinkedIn](https://www.linkedin.com/in/listenshareanalytics/)<br>
+  <a href="tel:+79163266925"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/phone.svg" width="16" height="16" align="absmiddle" alt="Phone"> +7 (916) 326-69-25</a><br>
+  <a href="https://t.me/yeganebirtane"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/telegram.svg" width="16" height="16" align="absmiddle" alt="Telegram"> @yeganebirtane</a><br>
+  <a href="https://mail.yandex.ru/compose?to=latikayegane@yandex.ru"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/email.svg" width="16" height="16" align="absmiddle" alt="Email"> latikayegane@yandex.ru</a><br>
+  <a href="https://www.linkedin.com/in/listenshareanalytics/"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/linkedin.svg" width="16" height="16" align="absmiddle" alt="LinkedIn"> LinkedIn</a><br>
 </p>
 
 ### Ecosystem
 
 <p align="left">
-  <a href="https://elenaphoenix.github.io/cv/"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/cv.svg" width="16" height="16" alt="CV"></a> [Interactive CV (Main Entry Point)](https://elenaphoenix.github.io/cv/)
+  <a href="https://elenaphoenix.github.io/cv/"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/cv.svg" width="16" height="16" align="absmiddle" alt="CV"> Interactive CV (Main Entry Point)</a>
 </p>
 
 ---
