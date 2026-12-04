@@ -12,7 +12,6 @@ Analyst with experience in IT and FinTech. Background in operations management a
   <a href="https://t.me/yeganebirtane"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/telegram.svg" width="16" height="16" alt="Telegram"> @yeganebirtane</a><br>
   <a href="mailto:latikayegane@yandex.ru"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/email.svg" width="16" height="16" alt="Email"> latikayegane@yandex.ru</a><br>
   <a href="https://www.linkedin.com/in/listenshareanalytics/"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/linkedin.svg" width="16" height="16" alt="LinkedIn"> LinkedIn</a><br>
-  <a href="https://github.com/ElenaPhoenix"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/github.svg" width="16" height="16" alt="GitHub"> GitHub</a>
 </p>
 
 ### Ecosystem
@@ -20,10 +19,6 @@ Analyst with experience in IT and FinTech. Background in operations management a
 <p align="left">
   <a href="https://elenaphoenix.github.io/cv/"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/cv.svg" width="16" height="16" alt="CV"> Interactive CV (Main Entry Point)</a><br>
   <a href="https://listenshareanalytics.atlassian.net/wiki/spaces/bd/overview"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/confluence.svg" width="16" height="16" alt="Confluence"> Data Alchemist Hub (Knowledge Base)</a><br>
-  <a href="https://datalens.ru/hckh8b6awmtc0?_no_controls=1"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/datalens.svg" width="16" height="16" alt="DataLens"> Resume Insights (BI Dashboard)</a><br>
-  <a href="https://listenshareanalytics.atlassian.net/jira/software/projects/SCRUM/boards/1"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/jira.svg" width="16" height="16" alt="Jira"> Data Alchemist Lab (Jira Board)</a><br>
-  <a href="https://stepik.org/users/583419611/profile"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/stepik.svg" width="16" height="16" alt="Stepik"> Stepik (Certifications)</a><br>
-  <a href="https://drive.google.com/drive/folders/1682pWZRqctI7lBejN3QwxGaZJj60jbpm"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/drive.svg" width="16" height="16" alt="Drive"> Google Drive (Artifacts)</a>
 </p>
 
 ---
