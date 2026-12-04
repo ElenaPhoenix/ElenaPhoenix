@@ -1,9 +1,6 @@
 <h1 align="center">Hi, I'm Elena! 👋</h1>
-<h3 align="center">Analyst | Data Engineer | Python Developer</h3>
 
-<p align="center">
 Analyst with experience in IT and FinTech. Background in operations management and foreign economic activity provides a systemic view of business processes. Specialized in automating routine reporting, building transparent ETL pipelines, and implementing AI tools to solve business problems.
-</p>
 
 ### Contact
 
@@ -17,8 +14,7 @@ Analyst with experience in IT and FinTech. Background in operations management a
 ### Ecosystem
 
 <p align="left">
-  <a href="https://elenaphoenix.github.io/cv/"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/cv.svg" width="16" height="16" alt="CV"> Interactive CV (Main Entry Point)</a><br>
-  <a href="https://listenshareanalytics.atlassian.net/wiki/spaces/bd/overview"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/confluence.svg" width="16" height="16" alt="Confluence"> Data Alchemist Hub (Knowledge Base)</a><br>
+  <a href="https://elenaphoenix.github.io/cv/"><img src="https://raw.githubusercontent.com/ElenaPhoenix/cv/main/icons/cv.svg" width="16" height="16" alt="CV"> Interactive CV (Main Entry Point)</a>
 </p>
 
 ---
